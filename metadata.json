@@ -1,0 +1,9 @@
+{
+  "name": "My First NFT",
+  "description": "NFT karya digital pertama saya, disimpan di IPFS",
+  "image": "https://ipfs.io/ipfs/bafkreiga26jnntusiglcanvysoebuktkbrjkey2zx3lcp3q6n3f4za66fe",
+  "attributes": [
+    { "trait_type": "Creator", "value": "Wapiiqo" },
+    { "trait_type": "Edition", "value": "1 of 1" }
+  ]
+}
